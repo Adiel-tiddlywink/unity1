@@ -1253,7 +1253,11 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 08bf0000
     m_LastClickedID: 48904
+<<<<<<< HEAD
     m_ExpandedIDs: 00000000dabd0000dcbd0000
+=======
+    m_ExpandedIDs: 
+>>>>>>> 4957335 (Initial Unity project commit)
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1282,7 +1286,11 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 7e020000
     m_LastClickedID: 638
+<<<<<<< HEAD
     m_ExpandedIDs: 00000000dabd0000dcbd0000
+=======
+    m_ExpandedIDs: 
+>>>>>>> 4957335 (Initial Unity project commit)
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
